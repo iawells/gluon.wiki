@@ -116,7 +116,7 @@ And delete it again:
     ijw@gluon:~/devstack$ gluon port-list # Will now have no IDs
     {}
 
-The next step is to create a VM and see it's working.  When you create a VM, you can no longer use networks (because the only thing a backend is guaranteed to have is ports, so all the network helper code in Nova is now disabled); instead you precreate ports and then use them when making the VM.  (This is not terribly elegant, and I'm trying to work out a good way to make Nova talk to Neutron and support net-id again, but right now it's down to basic functionality.)
+The next step is to create a VM and see it's working.  When you create a VM, you can no longer use networks in the boot command (because the only thing a backend is guaranteed to have is ports, so all the network helper code in Nova is now disabled); instead you precreate ports and then use them when making the VM.  (This is not terribly elegant, and I'm trying to work out a good way to make Nova talk to Neutron and support net-id again, but right now it's down to basic functionality.)
 
     ijw@gluon:~/devstack$ neutron port-create private # Make a port on devstack's precreated 'private' net
     Created a new port:

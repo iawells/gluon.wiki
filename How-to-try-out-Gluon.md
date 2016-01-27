@@ -1,8 +1,8 @@
-Preliminaries
+# Preliminaries
 
 Find yourself a nice clean machine.  I've been using Ubuntu but it shouldn't be particular.  If you happen to be doing this on a VM under VMWare or similar, you might want to take a snapshot of it while it's clean, so that you can go back and repeat things from fresh, though running devstack twice (unstack.sh / stack.sh) should also work.
 
-Getting the software
+# Getting the software
 
 Gluon has a devstack plugin, so the simple way to start is via devstack and a local config.  First, download devstack (use the version that provides Liberty, I've been developing on the stable branch for now):
 
@@ -87,6 +87,8 @@ Kick devstack off.  It will fetch all the repositories include three Gluon ones:
 
     $ ./stack.sh
     [lots of output followed by success]
+
+# Using Openstack with Gluon
 
 To make use of Gluon, here's some hints.
 

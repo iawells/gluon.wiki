@@ -90,6 +90,10 @@ Kick devstack off.  It will fetch all the repositories include three Gluon ones:
 
 # Using Openstack with Gluon
 
+First, load your credentials.  We're going to be the admin user here, working in the admin tenant.  Gluon doesn't currently check credentials and you don't have to be admin for the rest to work, so you can also try 'demo demo' if you wish (which devstack has made for you) or even make your own new user.
+
+    ijw@gluon:~/devstack$ . openrc admin admin    
+
 To make use of Gluon, here's some hints.
 
 There _is_ a CLI, but note that you would normally not talk to Gluon directly.  Neutron, or any other Gluon-respecting backend, tells Gluon that it's created a port.  Nova, or any other port consumer, refers to Gluon to bind and unbind ports.  The end user doesn't have to do anything; the behaviour is automatic.  The CLI is there for debugging.  And the first thing we'd like to do is test that things are working, so here we use the CLI to check that:

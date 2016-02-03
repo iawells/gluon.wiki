@@ -41,7 +41,7 @@ Apply this small patch to devstack.  I don't think this is needed long term when
              # a websockets/html5 or flash powered VNC console for vm instances
              NOVNC_FROM_PACKAGE=$(trueorfalse False NOVNC_FROM_PACKAGE)
 
-Next, write a local.conf file in devstack, to tell devstack what you want installing.  This is what I use:
+Next, write a ```~/devstack/local.conf``` file, to tell devstack what you want installing.  This is what I use:
 
     [[local|localrc]]
     

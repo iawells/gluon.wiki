@@ -116,7 +116,7 @@ Then we make a port and see what happens:
 
 And delete it again:
 
-    ijw@gluon:~/devstack$ gluon port-delete 12829d5f-d832-4dd2-8f11-02ef713c6b15
+    ijw@gluon:~/devstack$ neutron port-delete 12829d5f-d832-4dd2-8f11-02ef713c6b15
     ijw@gluon:~/devstack$ gluon port-list # Will now have no IDs
     {}
 

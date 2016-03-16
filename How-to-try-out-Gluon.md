@@ -129,3 +129,10 @@ The next step is to create a VM and see it's working.  When you create a VM, you
     [VM should now come up]
 
 More to come in this walkthrough: how to use the 'dummy' backend network provider and its API.
+
+If you are getting errors, make sure that the /etc/gluon/gluon.config has the following content:
+
+   NEUTRON_USERNAME = 'admin'
+   NEUTRON_PASSWORD = <password>
+   NEUTRON_TENANTNAME = 'admin'
+   KEYSTONE_URL = 'http://<ip>:5000/v2.0'

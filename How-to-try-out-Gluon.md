@@ -132,7 +132,7 @@ More to come in this walkthrough: how to use the 'dummy' backend network provide
 
 If you are getting errors, make sure that the /etc/gluon/gluon.config has the following content:
 
-   NEUTRON_USERNAME = 'admin'
-   NEUTRON_PASSWORD = <password>
-   NEUTRON_TENANTNAME = 'admin'
-   KEYSTONE_URL = 'http://<ip>:5000/v2.0'
+    NEUTRON_USERNAME = 'admin'
+    NEUTRON_PASSWORD = <password>
+    NEUTRON_TENANTNAME = 'admin'
+    KEYSTONE_URL = 'http://<ip>:5000/v2.0'

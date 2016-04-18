@@ -1,1 +1,2 @@
 Welcome to the gluon wiki!
+See [How to try out gluon](https://github.com/iawells/gluon/wiki/How-to-try-out-Gluon) for information on how to use this with devstack.  You will be using the demo branch, and this will run on Liberty.
